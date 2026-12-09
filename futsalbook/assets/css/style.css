@@ -1,0 +1,434 @@
+
+/* =========================================
+   DASAR APLIKASI
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f6f9;
+    color: #263445;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   LOGIN FUTSALBOOK
+========================================= */
+
+body.login-page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: #f1f3f5;
+}
+
+.login-card {
+    width: min(410px, 95vw);
+    background: #ffffff;
+    border: 1px solid #e1e5e9;
+    border-radius: 9px;
+    padding: 34px;
+    box-shadow: 0 4px 16px rgba(37, 54, 74, 0.08);
+}
+
+.login-brand {
+    text-align: center;
+    margin-bottom: 27px;
+}
+
+.login-brand h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #263b50;
+    margin: 0 0 7px;
+}
+
+.login-brand p {
+    color: #8893a0;
+    font-size: 13px;
+    margin: 0;
+}
+
+.login-card h5 {
+    color: #333333;
+    font-weight: 600;
+}
+
+.login-card .form-label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.login-card .form-control {
+    height: 44px;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+.login-card .btn-primary {
+    height: 44px;
+    background: #27669c;
+    border-color: #27669c;
+    color: #ffffff;
+}
+
+.login-card .btn-primary:hover {
+    background: #205581;
+    border-color: #205581;
+}
+
+.login-card .password-wrap {
+    position: relative;
+}
+
+.login-card .password-wrap input {
+    padding-right: 85px;
+}
+
+.login-card .password-wrap button {
+    position: absolute;
+    right: 10px;
+    top: 8px;
+    border: none;
+    background: transparent;
+    color: #27669c;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.login-card .password-wrap button:hover {
+    color: #17466d;
+}
+
+
+/* =========================================
+   LAYOUT APLIKASI
+========================================= */
+
+.app-shell {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+    width: 245px;
+    min-width: 245px;
+    background: #202831;
+    color: white;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 8px 38px;
+}
+
+.brand-mark {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: #176fc1;
+    display: grid;
+    place-items: center;
+    color: white;
+}
+
+.sidebar-caption {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+    color: #8c99a8;
+    margin: 0 12px 13px;
+}
+
+.nav-link-custom {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+    color: #c8d0d9;
+    padding: 12px 13px;
+    border-radius: 7px;
+    margin-bottom: 5px;
+}
+
+.nav-link-custom:hover,
+.nav-link-custom.active {
+    background: #176fc1;
+    color: white;
+}
+
+.nav-dot {
+    width: 7px;
+    height: 7px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+
+/* =========================================
+   KONTEN UTAMA
+========================================= */
+
+.main-area {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    background: white;
+    border-bottom: 1px solid #e7ebef;
+    padding: 22px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar h1 {
+    font-size: 23px;
+    margin: 0 0 6px;
+}
+
+.topbar p {
+    margin: 0;
+    color: #8693a2;
+    font-size: 12px;
+}
+
+.page-content {
+    padding: 25px 28px;
+    min-height: calc(100vh - 100px);
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.card {
+    border: 1px solid #e5e9ee;
+    border-radius: 10px;
+    box-shadow: 0 2px 9px rgba(24, 39, 56, .035);
+    margin-bottom: 20px;
+}
+
+.card-header {
+    background: white;
+    padding: 15px 19px;
+}
+
+.card-body {
+    padding: 19px;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.form-label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    font-size: 13px;
+    min-height: 39px;
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #4386c5;
+    box-shadow: 0 0 0 3px rgba(23, 111, 193, .10);
+}
+
+
+/* =========================================
+   TOMBOL
+========================================= */
+
+.btn {
+    font-size: 12px;
+    border-radius: 6px;
+    padding: 8px 13px;
+}
+
+.btn-primary {
+    background: #176fc1;
+    border-color: #176fc1;
+}
+
+.btn-primary:hover {
+    background: #125b9f;
+    border-color: #125b9f;
+}
+
+
+/* =========================================
+   TABEL
+========================================= */
+
+.table {
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.table thead th {
+    white-space: nowrap;
+}
+
+.table tbody td {
+    vertical-align: middle;
+}
+
+
+/* =========================================
+   DASHBOARD STATISTIK
+========================================= */
+
+.stat-card {
+    background: white;
+    border: 1px solid #e5e9ee;
+    border-radius: 10px;
+    padding: 19px;
+    height: 100%;
+}
+
+.stat-label {
+    color: #7d8998;
+    font-size: 12px;
+}
+
+.stat-value {
+    font-size: 25px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+
+/* =========================================
+   GRAFIK
+========================================= */
+
+.chart-card {
+    background: white;
+    border: 1px solid #e5e9ee;
+    border-radius: 10px;
+    padding: 19px;
+    height: 100%;
+}
+
+.chart-box {
+    position: relative;
+    height: 280px;
+}
+
+.subtle {
+    color: #8693a2;
+}
+
+
+/* =========================================
+   NOTIFIKASI
+========================================= */
+
+.alert {
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+
+    .app-shell {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+    }
+
+    .topbar {
+        padding: 17px;
+    }
+
+    .page-content {
+        padding: 16px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .login-card {
+        padding: 25px 20px;
+    }
+
+    .topbar h1 {
+        font-size: 19px;
+    }
+
+}
+
+
+/* =========================================
+   PRINT / CETAK
+========================================= */
+
+@media print {
+
+    .sidebar,
+    .topbar,
+    .btn,
+    .no-print {
+        display: none !important;
+    }
+
+    .main-area {
+        width: 100%;
+    }
+
+    .page-content {
+        padding: 0;
+    }
+
+    body {
+        background: white;
+    }
+
+    .card,
+    .stat-card,
+    .chart-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+
+}
